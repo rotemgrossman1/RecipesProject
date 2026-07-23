@@ -1,0 +1,289 @@
+[
+  {
+    "id": "recipe-001",
+    "title": "Classic Spaghetti Carbonara",
+    "description": "A creamy, comforting Italian classic made with pancetta, eggs, and Pecorino Romano.",
+    "ingredients": [
+      "400g spaghetti",
+      "150g pancetta or guanciale, diced",
+      "4 large eggs",
+      "100g grated Pecorino Romano cheese",
+      "Black pepper",
+      "Salt"
+    ],
+    "instructions": [
+      "Boil water in a large pot, salt generously, and cook spaghetti until al dente.",
+      "Meanwhile, fry the pancetta in a large skillet over medium heat until crispy.",
+      "In a bowl, whisk the eggs, cheese, and a generous amount of black pepper.",
+      "Drain the pasta, reserving a cup of pasta water.",
+      "Add the pasta to the skillet with the pancetta (off the heat) and toss well.",
+      "Quickly stir in the egg mixture, adding pasta water a little at a time to create a creamy sauce. Do not scramble the eggs.",
+      "Serve immediately with extra cheese and pepper."
+    ],
+    "cookingTime": 25,
+    "servings": 4,
+    "difficulty": "medium",
+    "rating": 4.8,
+    "createdAt": "2026-07-23T09:55:52.000Z"
+  },
+  {
+    "id": "recipe-002",
+    "title": "Vegetable Stir-Fry with Tofu",
+    "description": "A quick, healthy, and vibrant vegetable stir-fry with crispy tofu in a savory soy-ginger sauce.",
+    "ingredients": [
+      "1 block extra-firm tofu, pressed and cubed",
+      "2 cups mixed vegetables (broccoli, bell peppers, carrots, snap peas)",
+      "2 tbsp vegetable oil",
+      "3 tbsp soy sauce",
+      "1 tbsp sesame oil",
+      "1 tbsp grated fresh ginger",
+      "2 cloves garlic, minced",
+      "1 tbsp cornstarch",
+      "1/2 cup vegetable broth"
+    ],
+    "instructions": [
+      "Whisk soy sauce, sesame oil, ginger, garlic, cornstarch, and broth in a small bowl to make the sauce.",
+      "Heat 1 tbsp oil in a wok or large skillet over medium-high heat. Add tofu and cook until golden brown on all sides. Remove from pan.",
+      "Add remaining oil to the pan. Add vegetables and stir-fry for 4-5 minutes until tender-crisp.",
+      "Return tofu to the pan. Pour the sauce over the mixture and cook for 1-2 minutes until thickened and bubbly.",
+      "Serve hot over rice or noodles."
+    ],
+    "cookingTime": 30,
+    "servings": 3,
+    "difficulty": "easy",
+    "rating": 4.5,
+    "createdAt": "2026-07-23T09:55:52.000Z"
+  },
+  {
+    "id": "recipe-003",
+    "title": "Honey Mustard Glazed Salmon",
+    "description": "Flaky baked salmon fillets topped with a sweet and tangy honey mustard glaze.",
+    "ingredients": [
+      "4 salmon fillets",
+      "2 tbsp Dijon mustard",
+      "2 tbsp whole grain mustard",
+      "3 tbsp honey",
+      "1 tbsp olive oil",
+      "1 clove garlic, minced",
+      "Salt and pepper to taste",
+      "Lemon wedges for serving"
+    ],
+    "instructions": [
+      "Preheat oven to 200°C (400°F). Line a baking sheet with parchment paper.",
+      "In a small bowl, mix the mustards, honey, olive oil, and garlic.",
+      "Place salmon fillets on the baking sheet and season with salt and pepper.",
+      "Spoon the glaze evenly over each fillet.",
+      "Bake for 12-15 minutes, or until the salmon flakes easily with a fork.",
+      "Serve with lemon wedges."
+    ],
+    "cookingTime": 20,
+    "servings": 4,
+    "difficulty": "easy",
+    "rating": 4.7,
+    "createdAt": "2026-07-23T09:55:52.000Z"
+  },
+  {
+    "id": "recipe-004",
+    "title": "Spicy Black Bean Tacos",
+    "description": "Flavorful, protein-packed vegetarian tacos ready in minutes.",
+    "ingredients": [
+      "1 can (15 oz) black beans, rinsed and drained",
+      "1 tbsp olive oil",
+      "1/2 red onion, diced",
+      "1 tsp cumin",
+      "1 tsp chili powder",
+      "8 small corn tortillas",
+      "Toppings: avocado, cilantro, salsa, sour cream, lime wedges"
+    ],
+    "instructions": [
+      "Heat olive oil in a skillet over medium heat. Add onion and cook until softened.",
+      "Add black beans, cumin, chili powder, and a splash of water. Mash about half the beans with the back of a spoon.",
+      "Cook for 5 minutes, stirring occasionally, until heated through and slightly thickened.",
+      "Warm the tortillas in a dry skillet or microwave.",
+      "Assemble tacos by spooning the bean mixture into the tortillas and adding desired toppings."
+    ],
+    "cookingTime": 15,
+    "servings": 4,
+    "difficulty": "easy",
+    "rating": 4.6,
+    "createdAt": "2026-07-23T09:55:52.000Z"
+  },
+  {
+    "id": "recipe-005",
+    "title": "Lemon Herb Roast Chicken",
+    "description": "A juicy whole roasted chicken flavored with fresh lemon, garlic, and rosemary.",
+    "ingredients": [
+      "1 whole chicken (about 1.5kg or 3.5 lbs)",
+      "1 lemon, halved",
+      "4 cloves garlic, crushed",
+      "3 sprigs fresh rosemary",
+      "3 tbsp butter, melted",
+      "Salt and black pepper"
+    ],
+    "instructions": [
+      "Preheat oven to 220°C (425°F).",
+      "Pat the chicken dry with paper towels. Season the cavity generously with salt and pepper.",
+      "Stuff the cavity with the lemon halves, garlic, and rosemary.",
+      "Tie the legs together with kitchen twine and tuck the wings under the body.",
+      "Brush the entire chicken with melted butter and season generously with salt and pepper.",
+      "Roast for 1 hour to 1 hour 15 minutes, or until the juices run clear and the internal temperature reaches 74°C (165°F).",
+      "Let rest for 15 minutes before carving."
+    ],
+    "cookingTime": 90,
+    "servings": 4,
+    "difficulty": "medium",
+    "rating": 4.9,
+    "createdAt": "2026-07-23T09:55:52.000Z"
+  },
+  {
+    "id": "recipe-006",
+    "title": "Creamy Tomato Basil Soup",
+    "description": "A rich and comforting homemade soup, perfect for pairing with a grilled cheese sandwich.",
+    "ingredients": [
+      "2 cans (28 oz each) whole peeled tomatoes",
+      "1 onion, chopped",
+      "2 cloves garlic, minced",
+      "2 tbsp olive oil",
+      "1 cup vegetable broth",
+      "1/2 cup heavy cream",
+      "1/4 cup fresh basil leaves, torn",
+      "Salt and pepper"
+    ],
+    "instructions": [
+      "Heat olive oil in a large pot over medium heat. Add onion and cook until translucent.",
+      "Add garlic and cook for 1 minute.",
+      "Add the tomatoes (with their juices) and vegetable broth. Bring to a simmer.",
+      "Reduce heat to low and simmer for 20 minutes.",
+      "Use an immersion blender to puree the soup until smooth (or transfer to a blender in batches).",
+      "Stir in the heavy cream and fresh basil. Season with salt and pepper to taste.",
+      "Heat gently until warmed through; do not boil."
+    ],
+    "cookingTime": 35,
+    "servings": 4,
+    "difficulty": "easy",
+    "rating": 4.7,
+    "createdAt": "2026-07-23T09:55:52.000Z"
+  },
+  {
+    "id": "recipe-007",
+    "title": "Beef and Broccoli",
+    "description": "A takeout-style beef and broccoli dish that's easy to make at home.",
+    "ingredients": [
+      "350g flank steak, thinly sliced against the grain",
+      "3 cups broccoli florets",
+      "3 tbsp soy sauce",
+      "2 tbsp oyster sauce",
+      "1 tbsp brown sugar",
+      "1 tbsp cornstarch",
+      "1 tbsp vegetable oil",
+      "2 cloves garlic, minced",
+      "1 tsp grated ginger"
+    ],
+    "instructions": [
+      "In a small bowl, whisk together soy sauce, oyster sauce, brown sugar, and cornstarch. Set aside.",
+      "Heat 1/2 tbsp oil in a wok or large skillet over high heat.",
+      "Add the beef in a single layer and cook undisturbed for 1 minute to sear. Stir-fry for 1 more minute, then remove from pan.",
+      "Add the remaining 1/2 tbsp oil to the pan. Add broccoli, garlic, and ginger. Stir-fry for 2 minutes.",
+      "Add 2 tbsp of water, cover, and steam for 1 minute until broccoli is tender-crisp.",
+      "Return beef to the pan and pour in the sauce. Cook for 1-2 minutes, stirring constantly, until the sauce thickens and coats everything.",
+      "Serve immediately over steamed rice."
+    ],
+    "cookingTime": 25,
+    "servings": 3,
+    "difficulty": "medium",
+    "rating": 4.6,
+    "createdAt": "2026-07-23T09:55:52.000Z"
+  },
+  {
+    "id": "recipe-008",
+    "title": "Quinoa Salad with Roasted Chickpeas",
+    "description": "A healthy, satisfying salad packed with protein and crunch.",
+    "ingredients": [
+      "1 cup quinoa, rinsed",
+      "1 can (15 oz) chickpeas, rinsed and drained",
+      "1 cucumber, diced",
+      "1 pint cherry tomatoes, halved",
+      "1/4 red onion, finely chopped",
+      "1/4 cup feta cheese, crumbled",
+      "3 tbsp olive oil",
+      "1 tbsp lemon juice",
+      "1 tsp oregano",
+      "Salt and pepper"
+    ],
+    "instructions": [
+      "Cook quinoa according to package instructions. Let cool.",
+      "Preheat oven to 200°C (400°F). Toss chickpeas with 1 tbsp olive oil, salt, and pepper. Roast for 20-25 minutes until crispy.",
+      "In a large bowl, combine the cooled quinoa, cucumber, tomatoes, red onion, and feta.",
+      "In a small jar, shake together the remaining 2 tbsp olive oil, lemon juice, oregano, salt, and pepper.",
+      "Pour the dressing over the salad and toss well.",
+      "Top with roasted chickpeas just before serving."
+    ],
+    "cookingTime": 45,
+    "servings": 4,
+    "difficulty": "easy",
+    "rating": 4.4,
+    "createdAt": "2026-07-23T09:55:52.000Z"
+  },
+  {
+    "id": "recipe-009",
+    "title": "Garlic Butter Shrimp Pasta",
+    "description": "A quick and elegant pasta dish bursting with garlic and butter flavors.",
+    "ingredients": [
+      "250g linguine or spaghetti",
+      "350g large shrimp, peeled and deveined",
+      "4 tbsp unsalted butter",
+      "4 cloves garlic, minced",
+      "1/4 cup dry white wine or chicken broth",
+      "Juice of 1/2 lemon",
+      "1/4 cup fresh parsley, chopped",
+      "Red pepper flakes (optional)",
+      "Salt and pepper"
+    ],
+    "instructions": [
+      "Cook pasta in salted boiling water until al dente. Drain, reserving 1/2 cup pasta water.",
+      "Melt 2 tbsp butter in a large skillet over medium-high heat.",
+      "Add shrimp, season with salt and pepper, and cook for 1-2 minutes per side until pink. Remove shrimp from skillet.",
+      "Melt remaining 2 tbsp butter in the skillet. Add garlic and red pepper flakes, cooking for 30 seconds until fragrant.",
+      "Stir in white wine and lemon juice, scraping up any browned bits. Simmer for 2 minutes.",
+      "Toss the pasta and shrimp back into the skillet. Add a splash of pasta water if needed.",
+      "Stir in chopped parsley and serve immediately."
+    ],
+    "cookingTime": 20,
+    "servings": 3,
+    "difficulty": "medium",
+    "rating": 4.7,
+    "createdAt": "2026-07-23T09:55:52.000Z"
+  },
+  {
+    "id": "recipe-010",
+    "title": "Classic Chocolate Chip Cookies",
+    "description": "Chewy, soft, and loaded with chocolate chips.",
+    "ingredients": [
+      "2 1/4 cups all-purpose flour",
+      "1 tsp baking soda",
+      "1 tsp salt",
+      "1 cup (2 sticks) unsalted butter, softened",
+      "3/4 cup granulated sugar",
+      "3/4 cup packed brown sugar",
+      "1 tsp vanilla extract",
+      "2 large eggs",
+      "2 cups semi-sweet chocolate chips"
+    ],
+    "instructions": [
+      "Preheat oven to 190°C (375°F).",
+      "In a small bowl, combine flour, baking soda, and salt.",
+      "In a large bowl, beat butter, granulated sugar, brown sugar, and vanilla extract until creamy.",
+      "Add eggs one at a time, beating well after each addition.",
+      "Gradually beat in the flour mixture.",
+      "Stir in the chocolate chips.",
+      "Drop by rounded tablespoons onto ungreased baking sheets.",
+      "Bake for 9-11 minutes or until golden brown.",
+      "Cool on baking sheets for 2 minutes before removing to wire racks to cool completely."
+    ],
+    "cookingTime": 35,
+    "servings": 24,
+    "difficulty": "easy",
+    "rating": 4.9,
+    "createdAt": "2026-07-23T09:55:52.000Z"
+  }
+]
