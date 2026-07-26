@@ -1,62 +1,7 @@
 [
   {
-    "id": "recipe-001",
-    "title": "Classic Spaghetti Carbonara",
-    "description": "A creamy, comforting Italian classic made with pancetta, eggs, and Pecorino Romano.",
-    "ingredients": [
-      "400g spaghetti",
-      "150g pancetta or guanciale, diced",
-      "4 large eggs",
-      "100g grated Pecorino Romano cheese",
-      "Black pepper",
-      "Salt"
-    ],
-    "instructions": [
-      "Boil water in a large pot, salt generously, and cook spaghetti until al dente.",
-      "Meanwhile, fry the pancetta in a large skillet over medium heat until crispy.",
-      "In a bowl, whisk the eggs, cheese, and a generous amount of black pepper.",
-      "Drain the pasta, reserving a cup of pasta water.",
-      "Add the pasta to the skillet with the pancetta (off the heat) and toss well.",
-      "Quickly stir in the egg mixture, adding pasta water a little at a time to create a creamy sauce. Do not scramble the eggs.",
-      "Serve immediately with extra cheese and pepper."
-    ],
-    "cookingTime": 25,
-    "servings": 4,
-    "difficulty": "medium",
-    "rating": 4.8,
-    "createdAt": "2026-07-23T09:55:52.000Z"
-  },
-  {
-    "id": "recipe-002",
-    "title": "Vegetable Stir-Fry with Tofu",
-    "description": "A quick, healthy, and vibrant vegetable stir-fry with crispy tofu in a savory soy-ginger sauce.",
-    "ingredients": [
-      "1 block extra-firm tofu, pressed and cubed",
-      "2 cups mixed vegetables (broccoli, bell peppers, carrots, snap peas)",
-      "2 tbsp vegetable oil",
-      "3 tbsp soy sauce",
-      "1 tbsp sesame oil",
-      "1 tbsp grated fresh ginger",
-      "2 cloves garlic, minced",
-      "1 tbsp cornstarch",
-      "1/2 cup vegetable broth"
-    ],
-    "instructions": [
-      "Whisk soy sauce, sesame oil, ginger, garlic, cornstarch, and broth in a small bowl to make the sauce.",
-      "Heat 1 tbsp oil in a wok or large skillet over medium-high heat. Add tofu and cook until golden brown on all sides. Remove from pan.",
-      "Add remaining oil to the pan. Add vegetables and stir-fry for 4-5 minutes until tender-crisp.",
-      "Return tofu to the pan. Pour the sauce over the mixture and cook for 1-2 minutes until thickened and bubbly.",
-      "Serve hot over rice or noodles."
-    ],
-    "cookingTime": 30,
-    "servings": 3,
-    "difficulty": "easy",
-    "rating": 4.5,
-    "createdAt": "2026-07-23T09:55:52.000Z"
-  },
-  {
     "id": "recipe-003",
-    "title": "Honey Mustard Glazed Salmon",
+    "title": "An even newer title for recipie3",
     "description": "Flaky baked salmon fillets topped with a sweet and tangy honey mustard glaze.",
     "ingredients": [
       "4 salmon fillets",
@@ -80,32 +25,6 @@
     "servings": 4,
     "difficulty": "easy",
     "rating": 4.7,
-    "createdAt": "2026-07-23T09:55:52.000Z"
-  },
-  {
-    "id": "recipe-004",
-    "title": "Spicy Black Bean Tacos",
-    "description": "Flavorful, protein-packed vegetarian tacos ready in minutes.",
-    "ingredients": [
-      "1 can (15 oz) black beans, rinsed and drained",
-      "1 tbsp olive oil",
-      "1/2 red onion, diced",
-      "1 tsp cumin",
-      "1 tsp chili powder",
-      "8 small corn tortillas",
-      "Toppings: avocado, cilantro, salsa, sour cream, lime wedges"
-    ],
-    "instructions": [
-      "Heat olive oil in a skillet over medium heat. Add onion and cook until softened.",
-      "Add black beans, cumin, chili powder, and a splash of water. Mash about half the beans with the back of a spoon.",
-      "Cook for 5 minutes, stirring occasionally, until heated through and slightly thickened.",
-      "Warm the tortillas in a dry skillet or microwave.",
-      "Assemble tacos by spooning the bean mixture into the tortillas and adding desired toppings."
-    ],
-    "cookingTime": 15,
-    "servings": 4,
-    "difficulty": "easy",
-    "rating": 4.6,
     "createdAt": "2026-07-23T09:55:52.000Z"
   },
   {
@@ -285,5 +204,49 @@
     "difficulty": "easy",
     "rating": 4.9,
     "createdAt": "2026-07-23T09:55:52.000Z"
+  },
+  {
+    "id": "fbe9d087-1333-4802-a2d7-decf08552442",
+    "title": "Avocado Toast with Poached Egg",
+    "description": "Simple, nutritious, and delicious breakfast toast.",
+    "ingredients": [
+      "2 slices sourdough bread",
+      "1 ripe avocado",
+      "2 large eggs",
+      "Salt and red pepper flakes"
+    ],
+    "instructions": [
+      "Toast sourdough slices.",
+      "Mash avocado with salt and spread on toast.",
+      "Poach eggs in simmering water for 3 minutes.",
+      "Top toast with eggs and red pepper flakes."
+    ],
+    "cookingTime": 10,
+    "servings": 2,
+    "difficulty": "easy",
+    "rating": 4.8,
+    "createdAt": "2026-07-24T10:20:39.214Z"
+  },
+  {
+    "id": "1ffedd1a-04ce-4b20-9a20-e4780abf6f82",
+    "title": "Avocado Toast with Poached Egg",
+    "description": "Simple, nutritious, and delicious breakfast toast.",
+    "ingredients": [
+      "2 slices sourdough bread",
+      "1 ripe avocado",
+      "2 large eggs",
+      "Salt and red pepper flakes"
+    ],
+    "instructions": [
+      "Toast sourdough slices.",
+      "Mash avocado with salt and spread on toast.",
+      "Poach eggs in simmering water for 3 minutes.",
+      "Top toast with eggs and red pepper flakes."
+    ],
+    "cookingTime": 10,
+    "servings": 2,
+    "difficulty": "easy",
+    "rating": 4.8,
+    "createdAt": "2026-07-24T10:21:01.176Z"
   }
 ]

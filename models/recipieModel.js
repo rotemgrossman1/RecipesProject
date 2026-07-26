@@ -1,0 +1,63 @@
+const fs = require('fs');
+const nanoid = require('nanoid');
+
+async function getAllRecipies(){
+    const data = await fs.promises.readFile('./models/recipies.json');
+    const recipies = JSON.parse(data);
+    return recipies;
+}
+async function getRecipieById(id){
+    const recipies = await getAllRecipies();
+    const recipie = recipies.find((recipie)=>recipie.id === id);
+    return recipie;
+}
+async function createRecipie(body){
+    const recipies = await getAllRecipies();
+    const newRecipie = {
+        id: crypto.randomUUID(),
+        title: body.title,
+        description: body.description,
+        ingredients: body.ingredients || [],
+        instructions: body.instructions || [],
+        cookingTime: body.cookingTime,
+        servings: body.servings,
+        difficulty: body.difficulty,
+        rating: body.rating,
+        createdAt: new Date().toISOString()
+    };
+    recipies.push(newRecipie);
+    await fs.promises.writeFile('./models/recipies.json', JSON.stringify(recipies, null, 2));
+    return newRecipie;
+}
+async function updateRecipie(id, body){
+    const recipies = await getAllRecipies();
+    const index = recipies.findIndex((recipie)=>recipie.id === id);
+    if(index === -1){//not found the recipie with the given id
+        return null;
+    }
+    recipies[index] = {
+        ...recipies[index],
+        ...body,
+    };
+
+    await fs.promises.writeFile('./models/recipies.json', JSON.stringify(recipies, null, 2));//write the updated recipies array to the file
+    return recipies[index];//return the updated recipie
+}
+async function deleteRecipie(id){
+    const recipies = await getAllRecipies();
+    const index = recipies.findIndex((recipie)=>recipie.id === id);
+    if(index === -1){//not found the recipie with the given id
+        return null;
+    }
+    const [deletedRecipie] = recipies.splice(index, 1);//remove the recipie from the recipies array
+    await fs.promises.writeFile('./models/recipies.json', JSON.stringify(recipies, null, 2));//write the updated recipies array to the file
+    return deletedRecipie;//return the deleted recipie
+}
+
+module.exports = {
+    getAllRecipies,
+    getRecipieById,
+    createRecipie,
+    updateRecipie,
+    deleteRecipie
+}
