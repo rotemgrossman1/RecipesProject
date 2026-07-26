@@ -53,11 +53,20 @@ async function deleteRecipie(id){
     await fs.promises.writeFile('./models/recipies.json', JSON.stringify(recipies, null, 2));//write the updated recipies array to the file
     return deletedRecipie;//return the deleted recipie
 }
+async function getStats(){
+    const recipies = await getAllRecipies();
+    const stats = {
+        "total number of recipies": recipies.length,
+        "average cooking time": recipies.reduce((acc, recipie) => acc + recipie.cookingTime, 0) / recipies.length
+    }
+    return stats;
+}
 
 module.exports = {
     getAllRecipies,
     getRecipieById,
     createRecipie,
     updateRecipie,
-    deleteRecipie
+    deleteRecipie, 
+    getStats
 }

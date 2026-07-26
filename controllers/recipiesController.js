@@ -66,4 +66,12 @@ const updateRecipie=async(req,res)=>{
         res.status(500).json({error: error.message})
     }
 }
-module.exports={getAllRecipies, getRecipieById, createRecipie, deleteRecipie, updateRecipie}
+const getStats=async(req,res)=>{
+    try{
+        const stats = await models.getStats();
+        res.json(stats);
+    }catch(error){
+        res.status(500).json({error: error.message})
+    }
+}
+module.exports={getAllRecipies, getRecipieById, createRecipie, deleteRecipie, updateRecipie, getStats}
