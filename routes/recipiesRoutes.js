@@ -1,7 +1,7 @@
 const express = require('express');
 const router = express.Router();
 const recipiesController = require('../controllers/recipiesController');
-
+const { recipieValidation } = require("../middlewares/recipieValidation");
 
 router.get('/', (req,res)=>{
     res.send('Home Page');
@@ -9,8 +9,8 @@ router.get('/', (req,res)=>{
 router.get('/api/recipies/stats', recipiesController.getStats)//get recipies stats
 router.get('/api/recipies', recipiesController.getAllRecipies)//show all recipies
 router.get('/api/recipies/:id',recipiesController.getRecipieById)//show recipie with id
-router.post('/api/recipies', recipiesController.createRecipie)//create a new recipie
-router.put('/api/recipies/:id',recipiesController.updateRecipie)//update new recipie
+router.post('/api/recipies', recipieValidation, recipiesController.createRecipie)//create a new recipie
+router.patch('/api/recipies/:id', recipieValidation, recipiesController.updateRecipie)//update new recipie
 router.delete('/api/recipies/:id',recipiesController.deleteRecipie)//delete recepie with id
 
 

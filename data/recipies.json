@@ -248,5 +248,63 @@
     "difficulty": "easy",
     "rating": 4.8,
     "createdAt": "2026-07-24T10:21:01.176Z"
+  },
+  {
+    "id": "a6f4e081-e6ad-4545-bfca-43385e0bff61",
+    "title": "Creamy Mushroom Risotto",
+    "description": "A rich and cozy classic Italian risotto made with arborio rice, wild mushrooms, and fresh parmesan.",
+    "ingredients": [
+      "1.5 cups Arborio rice",
+      "4 cups vegetable or chicken broth",
+      "200g mixed mushrooms, sliced",
+      "1/2 cup dry white wine",
+      "1 small onion, finely diced",
+      "2 cloves garlic, minced",
+      "1/2 cup freshly grated Parmesan cheese",
+      "2 tbsp butter",
+      "2 tbsp olive oil",
+      "Salt and black pepper to taste"
+    ],
+    "instructions": [
+      "Warm the broth in a saucepan over low heat.",
+      "Heat olive oil and 1 tbsp butter in a large skillet. Add mushrooms and sauté until golden brown. Remove and set aside.",
+      "In the same skillet, add onion and cook until translucent. Add garlic and Arborio rice, stirring for 2 minutes to toast the rice.",
+      "Pour in the white wine and stir until completely absorbed.",
+      "Add the warm broth one ladleful at a time, stirring constantly until liquid is absorbed before adding more (about 18-20 minutes).",
+      "Stir in the cooked mushrooms, remaining butter, and Parmesan cheese. Season with salt and pepper, then serve immediately."
+    ],
+    "cookingTime": 35,
+    "servings": 4,
+    "difficulty": "medium",
+    "createdAt": "2026-07-30T08:20:08.656Z"
+  },
+  {
+    "title": "Easy Rissotto",
+    "id": "d83c58a0-b4d0-4f19-8be5-af53f46e9c35",
+    "description": "A rich and cozy classic Italian risotto made with arborio rice, wild mushrooms, and fresh parmesan.",
+    "ingredients": [
+      "1.5 cups Arborio rice",
+      "4 cups vegetable or chicken broth",
+      "200g mixed mushrooms, sliced",
+      "1/2 cup dry white wine",
+      "1 small onion, finely diced",
+      "2 cloves garlic, minced",
+      "1/2 cup freshly grated Parmesan cheese",
+      "2 tbsp butter",
+      "2 tbsp olive oil",
+      "Salt and black pepper to taste"
+    ],
+    "instructions": [
+      "Warm the broth in a saucepan over low heat.",
+      "Heat olive oil and 1 tbsp butter in a large skillet. Add mushrooms and sauté until golden brown. Remove and set aside.",
+      "In the same skillet, add onion and cook until translucent. Add garlic and Arborio rice, stirring for 2 minutes to toast the rice.",
+      "Pour in the white wine and stir until completely absorbed.",
+      "Add the warm broth one ladleful at a time, stirring constantly until liquid is absorbed before adding more (about 18-20 minutes).",
+      "Stir in the cooked mushrooms, remaining butter, and Parmesan cheese. Season with salt and pepper, then serve immediately."
+    ],
+    "cookingTime": 35,
+    "servings": 4,
+    "difficulty": "easy",
+    "createdAt": "2026-07-30T08:25:35.067Z"
   }
 ]

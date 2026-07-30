@@ -16,6 +16,7 @@ const recipieSchema = z.object({
     servings: z.number().positive().int(),
     difficulty: z.enum(["easy", "medium", "hard"]),
     date: z.string().datetime().optional(),
+    rating: z.number().nullable().default(null),
 });
 
 module.exports = { recipieSchema };

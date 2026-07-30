@@ -1,8 +1,9 @@
 const fs = require('fs');
+const path = require('path');
 const nanoid = require('nanoid');
-
+const recipesFilePath = path.join(__dirname, '../data/recipies.json');
 async function getAllRecipies(){
-    const data = await fs.promises.readFile('../data/recipies.json');
+    const data = await fs.promises.readFile(recipesFilePath, 'utf-8');
     const recipies = JSON.parse(data);
     return recipies;
 }
@@ -26,7 +27,7 @@ async function createRecipie(body){
         createdAt: new Date().toISOString()
     };
     recipies.push(newRecipie);
-    await fs.promises.writeFile('../data/recipies.json', JSON.stringify(recipies, null, 2));
+    await fs.promises.writeFile(recipesFilePath, JSON.stringify(recipies, null, 2));
     return newRecipie;
 }
 async function updateRecipie(id, body){
@@ -35,12 +36,13 @@ async function updateRecipie(id, body){
     if(index === -1){//not found the recipie with the given id
         return null;
     }
+    //we want to chande just the new fields and not the entire recipie
     recipies[index] = {
-        ...recipies[index],
-        ...body,
+        ...recipies[index],//keep the old fields
+        ...body,//update the new fields
     };
 
-    await fs.promises.writeFile('../data/recipies.json', JSON.stringify(recipies, null, 2));//write the updated recipies array to the file
+    await fs.promises.writeFile(recipesFilePath, JSON.stringify(recipies, null, 2));//write the updated recipies array to the file
     return recipies[index];//return the updated recipie
 }
 async function deleteRecipie(id){
@@ -50,7 +52,7 @@ async function deleteRecipie(id){
         return null;
     }
     const [deletedRecipie] = recipies.splice(index, 1);//remove the recipie from the recipies array
-    await fs.promises.writeFile('../data/recipies.json', JSON.stringify(recipies, null, 2));//write the updated recipies array to the file
+    await fs.promises.writeFile(recipesFilePath, JSON.stringify(recipies, null, 2));//write the updated recipies array to the file
     return deletedRecipie;//return the deleted recipie
 }
 async function getStats(){
