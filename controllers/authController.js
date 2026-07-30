@@ -1,4 +1,5 @@
 const authModel = require("../models/authModel.js");
+
 const jwt = require("jsonwebtoken");
 
 // async function signup(req, res, next) {
@@ -36,5 +37,16 @@ async function login(req, res, next) {
     next(err);
   }
 }
-
-module.exports = { login };
+async function information(req, res, next) {
+    try{
+        res.status(200).json({
+            success: true,
+            status: 200,
+            message: "User information retrieved successfully",
+            user: req.user
+        });
+    } catch (err) {
+        next(err);
+    }
+}
+module.exports = { login, information };
