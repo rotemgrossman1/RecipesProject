@@ -1,5 +1,6 @@
 const express = require('express');
 const recipiesRoutes = require('./routes/recipiesRoutes');
+const authRoutes = require('./routes/authRoutes');
 const morgan = require('morgan');
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -13,6 +14,7 @@ app.use(express.json());
 
 app.use(morgan('[:timestamp] :method :url :status :response-time ms'));
 app.use('/', recipiesRoutes);
+app.use('/api/auth', authRoutes);
 app.listen(PORT, () => {
     console.log(`Server is running on port ${PORT}`);
 });
