@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const nanoid = require('nanoid');
 const Recipe = require('./Recipie')
-const recipesFilePath = path.join(__dirname, '../data/recipies.json');
+
 async function getAllRecipies(){
     return await Recipe.findAll({
         order: [['created_at', 'DESC']],
