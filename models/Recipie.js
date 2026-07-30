@@ -51,7 +51,7 @@ const Recipe = sequelize.define('Recipe', {
     allowNull: false,
     defaultValue: true,
   },
-  userId: {
+  user_id: {
     type: DataTypes.UUID,
     field: 'user_id',
     allowNull: false,

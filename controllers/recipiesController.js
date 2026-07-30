@@ -17,11 +17,19 @@ const getRecipieById=async(req,res)=>{
         res.status(500).json({error: error.message})
     }
 }
-const createRecipie= async(req,res)=>{
-    const newRecipie = await models.createRecipie(req.body);
-    res.status(201).json(newRecipie);
+const createRecipie = async (req, res) => {
+  try {
+    // Extract the ID from dataValues or directly from req.user
+    const userId = req.user?.dataValues?.id;
     
-}
+    console.log('Extracted User ID:', userId);
+
+    const newRecipie = await models.createRecipie(req.body, userId);
+    res.status(201).json(newRecipie);
+  } catch (error) {
+    res.status(500).json({ error: error.message });
+  }
+};
 const deleteRecipie=async(req, res)=>{
     try{
         const deleted = await models.deleteRecipie(req.params.id);

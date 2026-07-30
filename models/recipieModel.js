@@ -11,7 +11,7 @@ async function getAllRecipies(){
 async function getRecipieById(id){
     return await Recipe.findByPk(id);
 }
-async function createRecipie(body, userId){
+async function createRecipie(body, user_id){
     return await Recipe.create({
         id: crypto.randomUUID(),
         title: body.title,
@@ -23,7 +23,7 @@ async function createRecipie(body, userId){
         difficulty: body.difficulty,
         rating: body.rating,
         createdAt: new Date().toISOString(),
-        userId: userId || body.userId,
+        user_id: user_id || body.user_id,
     });
 }
 async function updateRecipie(id, body){
