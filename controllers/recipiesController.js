@@ -20,24 +20,7 @@ const getRecipieById=async(req,res)=>{
 const createRecipie= async(req,res)=>{
     const newRecipie = await models.createRecipie(req.body);
     res.status(201).json(newRecipie);
-    // const recipieValidatedResult = recipieValidation(req.body);
-    // if (!validationResult.success) {
-    //     // Return structured Zod validation errors to the client
-    //     return res.status(400).json({
-    //         error: "Validation failed",
-    //         details: validationResult.error.flatten().fieldErrors
-    //     });
-    // }
-    // try{
-    //     const newRecipie = await  models.createRecipie(recipieValidatedResult.data);
-    //     res.status(201).json({
-    //         message: 'Recipie created successfully',
-    //         data: newRecipie
-    //     })
-    // }catch(error){
-    //     console.error("Error inside createRecipie:", error);
-    //     return res.status(500).json({ error: 'Internal server error' });
-    // }
+    
 }
 const deleteRecipie=async(req, res)=>{
     try{

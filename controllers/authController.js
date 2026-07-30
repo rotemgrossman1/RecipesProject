@@ -1,5 +1,5 @@
 const authModel = require("../models/authModel.js");
-
+const models = require('../models/recipieModel');
 const jwt = require("jsonwebtoken");
 
 // async function signup(req, res, next) {
@@ -49,4 +49,21 @@ async function information(req, res, next) {
         next(err);
     }
 }
-module.exports = { login, information };
+async function addPic(req, res, next) {
+    try {
+        const { imageUrl } = req.body;
+        if (!imageUrl) {
+            throw { status: 400, message: "Image URL is required" };
+        }
+        const updatedUser = await authModel.updateRecipie(req.user.id, imageUrl);
+        res.status(200).json({
+            success: true,
+            status: 200,
+            message: "Image added successfully",
+            user: updatedUser
+        });
+    } catch (err) {
+        next(err);
+    }
+}
+module.exports = { login, information, addPic };
