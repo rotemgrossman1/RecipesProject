@@ -25,11 +25,16 @@ async function login(req, res, next) {
     }
 
     const token = jwt.sign(user, process.env.JWT_SECRET, { expiresIn: "24h" });
-
-    res.status(200).json({ user, token });
+    res.status(200).json({
+      success: true,
+      status: 200,
+      message: "Login successful",
+      user,
+      token
+    });
   } catch (err) {
     next(err);
   }
 }
 
-module.exports = { login, signup };
+module.exports = { login };

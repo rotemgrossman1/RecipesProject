@@ -1,4 +1,4 @@
-const bcrypt = require("bcrypt");
+const bcrypt = require("bcryptjs");
 
 const users = [
     {
@@ -39,10 +39,13 @@ const users = [
 async function login(email, password) {
   const user = users.find((user) => user.email === email);
 
-  if (user && bcrypt.compare(password, user.password)) {
-    const { password: _, ...userNoPassword } = user;// Exclude the password from the returned user object
-    return userNoPassword;
+  if (user && await bcrypt.compare(password, user.password)) {
+    // Exclude password, createdAt, and updatedAt from the returned user object
+    const { password: _, createdAt, updatedAt, ...cleanUser } = user;
+    return cleanUser;
   }
+
+  return null;
 }
 
 module.exports = { login };
