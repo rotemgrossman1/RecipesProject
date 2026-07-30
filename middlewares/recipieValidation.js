@@ -1,4 +1,4 @@
-const { recipieSchema } = require("../data/recipieSchema");
+const { recipieSchema, updateRecipeSchema } = require("../data/recipieSchema");
 
 function recipieValidation(req, res, next) {
   const result = recipieSchema.safeParse(req.body);
@@ -16,5 +16,19 @@ function recipieValidation(req, res, next) {
         next(); // Call next() to pass control to the next middleware
     }
 }
+function updateRecipieValidation(req, res, next) {
+  const result = updateRecipeSchema.safeParse(req.body);
+  if (result.success) {
+    return next();
+  }
 
-module.exports = { recipieValidation };
+  return res.status(400).json({
+    error: "Validation Error",
+    details: result.error.issues.map(issue => ({
+      field: issue.path.join('.'),
+      message: issue.message
+    }))
+  });
+}
+
+module.exports = { recipieValidation, updateRecipieValidation };

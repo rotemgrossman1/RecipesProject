@@ -5,7 +5,7 @@ const authRoutes = require('./routes/authRoutes');
 const morgan = require('morgan');
 const app = express();
 const PORT = process.env.PORT || 3000;
-
+const sequelize = require('./models/db');
 // 2. Define custom token for ISO Timestamp (or human-readable time)
 morgan.token('timestamp', () => new Date().toISOString());
 
@@ -16,7 +16,23 @@ app.use(express.json());
 app.use(morgan('[:timestamp] :method :url :status :response-time ms'));
 app.use('/api/auth', authRoutes);
 app.use('/', recipiesRoutes);
+app.use((err, req, res, next) => {
+  const status = err.status || 500;
+  const message = err.message || "Internal Server Error";
 
-app.listen(PORT, () => {
-    console.log(`Server is running on port ${PORT}`);
+  res.status(status).json({
+    success: false,
+    status: status,
+    message: message
+  });
 });
+sequelize.authenticate()
+  .then(() => {
+    console.log('PostgreSQL connected via Sequelize successfully.');
+    app.listen(PORT, () => {
+      console.log(`Server is running on port ${PORT}`);
+    });
+  })
+  .catch((err) => {
+    console.error('Unable to connect to PostgreSQL database:', err);
+  });

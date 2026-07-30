@@ -1,21 +1,26 @@
 const jwt = require("jsonwebtoken");
 
 function authenticate(req, res, next) {
-  const token = req.header("Authorization").replace("Bearer ", "");
+  const authHeader = req.header("Authorization");
 
-  if (!token) {
-    throw { status: 401, message: "No token provided" };
+  if (!authHeader) {
+    const err = new Error("No token provided");
+    err.status = 401;
+    return next(err); // Pass error to Express error handler
   }
+
+  const token = authHeader.replace("Bearer ", "").trim();
 
   try {
     const decodedUser = jwt.verify(token, process.env.JWT_SECRET);
-    req.user = decodedUser; // add user into the request (so other handlers will have the authenticated user)
+    req.user = decodedUser;
     next();
   } catch (err) {
-    if (err.name === "TokenExpiredError") {
-      throw { status: 401, message: "Token expired" };
-    }
-    throw { status: 401, message: "Invalid token" };
+    const authError = new Error(
+      err.name === "TokenExpiredError" ? "Token expired" : "Invalid token"
+    );
+    authError.status = 401;
+    return next(authError); // Pass error to Express error handler
   }
 }
 
