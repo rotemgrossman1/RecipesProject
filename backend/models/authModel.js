@@ -12,13 +12,8 @@ async function signup(email, username, password, first_name, last_name) {
   const userInstance = await User.create({ email, username, password: hashedPassword, first_name, last_name });
   const user = userInstance.toJSON();
   const { password: _, ...cleanUser } = user;
-  
-  const token = jwt.sign(
-    { userId: cleanUser.id, email: cleanUser.email },
-    process.env.JWT_SECRET || 'your_fallback_secret',
-    { expiresIn: '24h' }
-  );
-  return { ...cleanUser, token };
+
+  return cleanUser;
 }
 async function login(email, password) {
   try {
