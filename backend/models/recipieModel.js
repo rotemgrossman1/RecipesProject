@@ -91,6 +91,11 @@ async function updateRecipie(id, body){
 async function deleteRecipie(id){
     const recipe = await Recipe.findByPk(id);
     if(!recipe) return null;
+    if(recipe.imageUrl){
+        //delete the image file from the uploads folder
+        const imagePath = path.join(__dirname, '../', recipe.imageUrl);
+        await fs.unlink(imagePath);
+    }
     await recipe.destroy();
     return recipe;
  }
