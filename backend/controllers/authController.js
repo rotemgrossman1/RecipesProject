@@ -11,7 +11,7 @@ const generateToken = (user) => {
 async function signup(req, res, next) {
   try {
     const { email, password, username, first_name, last_name } = req.body;
-    
+
     const user = await authModel.signup(email, username, password, first_name, last_name);
     const token = generateToken(user);
     
